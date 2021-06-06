@@ -1,0 +1,1 @@
+* [Add Android](https://github.com/textsmsfast/TextSmsFast_api/wiki/)
