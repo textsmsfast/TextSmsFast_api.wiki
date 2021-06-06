@@ -1,1 +1,1 @@
-* [Add Android](https://github.com/textsmsfast/TextSmsFast_api/wiki/)
+*[Connect a Device](https://github.com/textsmsfast/TextSmsFast_api/wiki/1.2-how-to-connect-an-android-device.html)
